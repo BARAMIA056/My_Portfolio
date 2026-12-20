@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baramia056.github.io/My_Portfolio/sitemap.xml
